@@ -155,7 +155,7 @@ namespace CutTheRopeDX.Tests
                 Assert.Equal(4, Application.GetTexture(Resources.Img.MenuPackSelectionIcons1TimeTravel).quadRects.Length);
                 Assert.Equal(2, Application.GetTexture(Resources.Img.MenuPackSelectionIcons2TimeTravel).quadRects.Length);
                 Assert.Equal(15, Application.GetTexture(Resources.Img.MenuBgrsTimeTravel).quadRects.Length);
-                Assert.Equal(18, Application.GetTexture(Resources.Img.MenuLevelsTimeTravel).quadRects.Length);
+                Assert.Equal(20, Application.GetTexture(Resources.Img.MenuLevelsTimeTravel).quadRects.Length);
                 Assert.Equal(33, Application.GetTexture(Resources.Img.MenuLoadingTimeTravel).quadRects.Length);
 
                 foreach ((string xml, string sheet, int parts) in new[]
